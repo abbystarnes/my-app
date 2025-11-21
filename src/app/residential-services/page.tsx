@@ -73,7 +73,7 @@ export default function ResidentialServices() {
             {services.map((service, index) => (
               <Link
                 key={index}
-                href={`/residential-services/${service.title.toLowerCase().replace(/\s+/g, '-').replace(/[&:]/g, '')}`}
+                href={`/residential-services/${service.title.toLowerCase().replace(/[&:]/g, '-').replace(/\s+/g, '-').replace(/-+/g, '-').replace(/^-|-$/g, '')}`}
                 className="group relative h-56 md:h-72 lg:h-80 overflow-hidden"
               >
                 {/* Desaturated background image with dark overlay */}
